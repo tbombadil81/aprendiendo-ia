@@ -22,4 +22,5 @@ Itinerario de 12 meses (nov. 2026 – nov. 2027) para convertirme en profesional
 ### Semana 1 (9 nov. 2026)
 - Instalados VS Code, Git y Python 3.14 en Ubuntu 26.04.
 - Creadas las cuentas de GitHub, Hugging Face y Colab.
-- Aprendido: qué es un repositorio y cómo crearlo con `gh`.
+- Aprendido: qué es un repositorio, cómo crearlo con `gh` y a través de la web.
+- Subscripción a 4 de los recursos indicados en la biblioteca.
