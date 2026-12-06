@@ -24,3 +24,10 @@ Itinerario de 12 meses (28 nov. 2026 – 27 nov. 2027) para convertirme en profe
 - Creadas las cuentas de GitHub, Hugging Face y Colab.
 - Aprendido: qué es un repositorio, cómo crearlo con `gh` y a través de la web.
 - Subscripción a 4 de los recursos indicados en la biblioteca.
+
+
+### Semana 1 del Currículo 2.0 (28 nov. – 4 dic. 2026)
+- Horas dedicadas: unas 3 (semana de mucho cansancio).
+- Hecho: AI For Everyone, módulos 1 y 2; plantillas de proyecto y reflexión comercial; README con las fases del Currículo 2.0; inventario de 20 tareas repetitivas en `fase-0/tareas.md`.
+- Ideas de AI For Everyone: repaso de machine learning, big data y de lo que la IA puede y no puede hacer; el flujo de trabajo de un proyecto de machine learning; cómo se eligen proyectos donde aplicar IA (viabilidad técnica y valor de negocio).
+- Dificultad: poco tiempo por cansancio; pendiente fijar días y horas para las 4 sesiones.
