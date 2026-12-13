@@ -29,4 +29,4 @@ Licencias, uso de API y horas de mantenimiento.
 
 ## 10. Posibilidades comerciales
 A quién se le podría vender, por cuánto y qué habría que adaptar.
-EOF
+
