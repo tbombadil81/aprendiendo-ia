@@ -6,8 +6,8 @@ Itinerario de 12 meses (28 nov. 2026 – 27 nov. 2027) para convertirme en profe
 
 | Fase | Contenido | Periodo | Estado |
 | --- | --- | --- | --- |
-| 0 | Preparación del entorno y diagnóstico | 28 nov. – 11 dic. 2026 | En curso |
-| 1 | Fundamentos de IA | 12 – 27 dic. 2026 | Pendiente |
+| 0 | Preparación del entorno y diagnóstico | 28 nov. – 11 dic. 2026 | Hecha |
+| 1 | Fundamentos de IA | 12 – 27 dic. 2026 | En curso |
 | 2 | Asistentes y contexto | 28 dic. 2026 – 27 ene. 2027 | Pendiente |
 | 3 | Consultoría y detección de oportunidades | 28 ene. – 27 feb. 2027 | Pendiente |
 | 4 | Automatización de procesos | 28 feb. – 27 mar. 2027 | Pendiente |
